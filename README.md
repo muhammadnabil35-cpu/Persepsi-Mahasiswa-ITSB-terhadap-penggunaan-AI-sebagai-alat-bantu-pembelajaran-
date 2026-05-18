@@ -1,0 +1,2 @@
+# Persepsi-Mahasiswa-ITSB-terhadap-penggunaan-AI-sebagai-alat-bantu-pembelajaran-
+AI membawa tantangan baru di ITSB. Di satu sisi, mahasiswa memakainya untuk efisiensi belajar sains-teknologi. Di sisi lain, ada risiko ketergantungan yang mengancam daya kritis. Fenomena ini memicu urgensi kajian terkait persepsi mahasiswa ITSB dalam menjaga batasan etis penggunaan AI agar kualitas penalaran mandiri tetap terjaga.
